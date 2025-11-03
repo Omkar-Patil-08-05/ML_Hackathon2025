@@ -1,0 +1,12 @@
+{
+  "model_evaluated": "hangman_dqn_best.pth",
+  "total_games": 2000,
+  "successes": 1869,
+  "success_rate": 0.9345,
+  "total_wrong_guesses": 3592,
+  "total_repeated_guesses": 0,
+  "score_from_success": 1869.0,
+  "penalty_wrong": 17960,
+  "penalty_repeated": 0,
+  "final_score": -16091.0
+}
